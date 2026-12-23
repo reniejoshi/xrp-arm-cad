@@ -1,0 +1,15 @@
+# Inventor automatic backup folders & lock files
+OldVersions/
+*.lck
+*.bak
+*.log
+*.tmp
+~*
+
+# Windows thumbnails
+Thumbs.db
+Desktop.ini
+
+# Other files
+OldDesigns/
+XRP template I made in 5 minutes.ipt
